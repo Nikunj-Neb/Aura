@@ -1,0 +1,20 @@
+name: Aura usability feedback
+description: Tell us how a test with fictional data went.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Omit personal details, journal text, chats, screenshots, keys and passphrases. This tracker cannot provide personal support."
+  - type: input
+    attributes:
+      label: Aura version, browser and operating system
+      placeholder: v0.1.0, Firefox, Windows
+  - type: textarea
+    attributes:
+      label: What did you try and what happened?
+      description: Describe the steps using fictional examples. Could you finish the task?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What felt clear or confusing? What would you change?

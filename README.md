@@ -2,6 +2,19 @@
 
 A minimalist cat-themed AI self-help workspace for adults. Aura is not therapy, diagnosis or emergency care, and has not been clinically validated.
 
+![Aura chat with the two cat companions](docs/chat.png)
+
+| Journal | Practice library |
+| --- | --- |
+| ![Blank journal page with autosave status](docs/journal.png) | ![Practice library with guided activities](docs/tools.png) |
+
+## Try Aura and share feedback
+
+Adults 18+ can try this five-minute test without an API key. Run Aura locally as described below, skipping the key for this test. Open **Your space**, create a journal page with a fictional title, find it using search, then try a practice. Could you tell where your page was saved?
+
+[Share feedback on GitHub](https://github.com/Nikunj-Neb/Aura/issues/new?template=feedback.yml). Issues are public. Leave out personal details, journal text, chats, screenshots and credentials.
+
+
 ## Run locally
 
 Python 3.10+ is required, with no additional packages. Set GEMINI_API_KEY in the server environment, run `python server.py`, and open http://127.0.0.1:4173. The default model is gemini-3.1-flash-lite; AURA_MODEL can select another supported model. Credentials remain on the server and are not included in this download. Keep dist/ beside server.py. This loopback-only development server is not suitable for public hosting.
@@ -73,3 +86,11 @@ Finish chat opens an optional short check-in only after a conversation has had a
 Reviews save with the normal encrypted private-storage setting and can be viewed, excluded from memory, or deleted under the related conversation log. Check-in memory must be enabled before future chats can receive them. Locking clears in-progress feedback and other private drafts. A small non-content welcome flag can remember the onboarding acknowledgment in this browser; Delete my Aura data clears it.
 
 Cats remain original flat SVG artwork with a rounder silhouette, large faces, soft paws, ear flicks, blinking and hover nuzzles. No VideoGen or Pollo integration, promotional link, third-party video or 3D asset is used in the application.
+
+## Tests
+
+Run `node check.cjs` and `python check_server.py` from the repository root. CI uses Node.js 24 and Python 3.12. No live Gemini key is needed.
+
+## License
+
+[MIT](LICENSE) © 2026 Nikunj-Neb
